@@ -1,0 +1,13 @@
+# Default placeholder Caddyfile. Replace example domains with your own.
+{
+  # Optional: email address for Let's Encrypt notifications
+  email you@example.com
+}
+
+app1.example.com {
+  reverse_proxy app1:3000
+}
+
+app2.example.com {
+  reverse_proxy app2:5000
+}
